@@ -1,0 +1,255 @@
+import React from "react";
+
+const profileImage = "data:image/jpeg;base64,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";
+
+export default function PortfolioWebsite() {
+  const technicalSkills = [
+    "Hardware and software troubleshooting",
+    "Windows operating system support",
+    "Basic networking and connectivity",
+    "System setup and configuration",
+    "Microsoft Office support",
+    "Basic IT security awareness",
+    "Documentation and reporting",
+    "User support and communication",
+  ];
+
+  const softSkills = [
+    "Customer service",
+    "Problem-solving",
+    "Patience with users",
+    "Teamwork",
+    "Time management",
+    "Willingness to learn",
+  ];
+
+  const projects = [
+    {
+      title: "IT Troubleshooting and System Setup",
+      icon: "🛠️",
+      description:
+        "A practical academic project focused on identifying technical issues, checking system settings, testing possible solutions, and understanding how to support users in a structured way.",
+      learned:
+        "This helped me understand that IT support requires patience, logical thinking, clear documentation, and checking basic causes before escalating issues.",
+      skills: ["Troubleshooting", "System setup", "Problem-solving", "Documentation"],
+    },
+    {
+      title: "Basic Networking and Connectivity Practice",
+      icon: "🌐",
+      description:
+        "A learning activity based on basic networking concepts, internet connectivity issues, and how device connection problems can affect users in a workplace environment.",
+      learned:
+        "I learned that network issues can be caused by device settings, connection problems, or wider network faults, so asking the right questions is important.",
+      skills: ["Basic networking", "Connectivity checks", "User support", "Escalation awareness"],
+    },
+    {
+      title: "User Support and Communication",
+      icon: "👤",
+      description:
+        "My customer-facing experience has helped me build patience, communication, and the ability to support people clearly during busy or stressful situations.",
+      learned:
+        "I learned that users want to feel heard and supported. This is important in IT because not every user can explain technical problems clearly.",
+      skills: ["Communication", "Customer service", "Teamwork", "Professional support"],
+    },
+  ];
+
+  return (
+    <div className="min-h-screen bg-slate-950 text-slate-100 font-sans">
+      <header className="sticky top-0 z-50 bg-slate-950/95 border-b border-slate-800">
+        <nav className="max-w-6xl mx-auto px-5 py-4 flex items-center justify-between">
+          <div>
+            <h1 className="text-lg font-semibold tracking-wide">Shreepunj Maharjan</h1>
+            <p className="text-xs text-slate-400">IT Support Portfolio</p>
+          </div>
+          <div className="hidden md:flex gap-6 text-sm text-slate-300">
+            <a href="#about" className="hover:text-white">About</a>
+            <a href="#skills" className="hover:text-white">Skills</a>
+            <a href="#projects" className="hover:text-white">Projects</a>
+            <a href="#goals" className="hover:text-white">Goals</a>
+            <a href="#contact" className="hover:text-white">Contact</a>
+          </div>
+        </nav>
+      </header>
+
+      <main>
+        <section className="max-w-6xl mx-auto px-5 py-20 md:py-28 grid md:grid-cols-2 gap-12 items-center">
+          <div>
+            <p className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-blue-500/10 text-blue-300 border border-blue-500/20 text-sm mb-6">
+              💻 Entry-Level IT Support Technician
+            </p>
+            <h2 className="text-4xl md:text-6xl font-bold leading-tight mb-6">
+              Building a career in IT support through problem-solving and user care.
+            </h2>
+            <p className="text-slate-300 text-lg leading-8 mb-8">
+              I am a recent Bachelor of Information Technology graduate based in Hurstville, NSW. I am seeking an entry-level IT Support Technician or Help Desk role where I can apply my skills in troubleshooting, basic networking, system support, and clear communication with users.
+            </p>
+            <div className="flex flex-wrap gap-4">
+              <a href="#projects" className="px-6 py-3 rounded-2xl bg-blue-500 text-white font-medium hover:bg-blue-600 shadow-lg shadow-blue-500/20">
+                View My Projects
+              </a>
+              <a href="#contact" className="px-6 py-3 rounded-2xl border border-slate-700 text-slate-100 hover:bg-slate-900">
+                Contact Me
+              </a>
+            </div>
+          </div>
+
+          <div className="bg-slate-900 border border-slate-800 rounded-3xl p-8 shadow-2xl">
+            <div className="flex items-center gap-5 mb-6">
+              <img
+                src={profileImage}
+                alt="Shreepunj Maharjan professional headshot"
+                className="w-28 h-28 rounded-3xl object-cover border-2 border-blue-400/50 shadow-xl shadow-blue-500/20"
+              />
+              <div>
+                <p className="text-blue-300 text-sm font-medium">Professional Profile</p>
+                <p className="text-slate-400 text-sm mt-1">IT Support / Help Desk Candidate</p>
+              </div>
+            </div>
+            <h3 className="text-2xl font-semibold mb-4">Portfolio Snapshot</h3>
+            <div className="space-y-4 text-slate-300">
+              <p>✅ Bachelor of Information Technology graduate</p>
+              <p>✅ Interested in IT Support, Help Desk, and Technical Support roles</p>
+              <p>✅ Focused on troubleshooting, user support, and basic networking</p>
+              <p>✅ Strong customer service and communication background</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="about" className="bg-slate-900/70 border-y border-slate-800">
+          <div className="max-w-6xl mx-auto px-5 py-16 grid md:grid-cols-3 gap-8">
+            <div>
+              <p className="text-blue-300 font-medium mb-2">About Me</p>
+              <h2 className="text-3xl font-bold">A beginner IT professional ready to learn and support users.</h2>
+            </div>
+            <div className="md:col-span-2 text-slate-300 leading-8 text-lg">
+              <p>
+                I enjoy helping people solve technology problems, especially when users feel confused or frustrated. Through my IT studies, I have developed foundational knowledge in computer systems, troubleshooting, networking concepts, and system support.
+              </p>
+              <p className="mt-4">
+                I understand that IT support is not only about fixing technical issues. It is also about listening carefully, asking the right questions, explaining things simply, and making users feel supported.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section id="skills" className="max-w-6xl mx-auto px-5 py-16">
+          <div className="mb-10">
+            <p className="text-blue-300 font-medium mb-2">Skills</p>
+            <h2 className="text-3xl md:text-4xl font-bold">What I can bring to an IT support team</h2>
+          </div>
+
+          <div className="grid md:grid-cols-2 gap-8">
+            <div className="bg-slate-900 border border-slate-800 rounded-3xl p-7">
+              <h3 className="text-2xl font-semibold mb-6">💻 Technical Skills</h3>
+              <div className="grid gap-3">
+                {technicalSkills.map((skill) => (
+                  <div key={skill} className="flex gap-3 text-slate-300">
+                    <span className="text-blue-300">✓</span>
+                    <span>{skill}</span>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            <div className="bg-slate-900 border border-slate-800 rounded-3xl p-7">
+              <h3 className="text-2xl font-semibold mb-6">🤝 Transferable Skills</h3>
+              <div className="grid gap-3">
+                {softSkills.map((skill) => (
+                  <div key={skill} className="flex gap-3 text-slate-300">
+                    <span className="text-blue-300">✓</span>
+                    <span>{skill}</span>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="projects" className="bg-slate-900/70 border-y border-slate-800">
+          <div className="max-w-6xl mx-auto px-5 py-16">
+            <div className="mb-10">
+              <p className="text-blue-300 font-medium mb-2">Project Evidence</p>
+              <h2 className="text-3xl md:text-4xl font-bold">Portfolio projects and learning examples</h2>
+              <p className="text-slate-400 mt-4 max-w-3xl">
+                These examples show my current IT support knowledge, learning experiences, and transferable skills. Screenshots, certificates, or diagrams can be added later to make this portfolio stronger.
+              </p>
+            </div>
+
+            <div className="grid lg:grid-cols-3 gap-7">
+              {projects.map((project) => (
+                <article key={project.title} className="bg-slate-950 border border-slate-800 rounded-3xl p-7 hover:border-blue-500/40 transition">
+                  <div className="w-14 h-14 rounded-2xl bg-blue-500/15 text-blue-300 flex items-center justify-center mb-5 text-3xl">
+                    {project.icon}
+                  </div>
+                  <h3 className="text-xl font-semibold mb-3">{project.title}</h3>
+                  <p className="text-slate-300 leading-7 mb-5">{project.description}</p>
+                  <div className="bg-slate-900 rounded-2xl p-4 mb-5">
+                    <p className="text-sm text-blue-300 font-medium mb-2">What I learned</p>
+                    <p className="text-slate-300 text-sm leading-6">{project.learned}</p>
+                  </div>
+                  <div className="flex flex-wrap gap-2">
+                    {project.skills.map((skill) => (
+                      <span key={skill} className="text-xs px-3 py-1 rounded-full bg-slate-800 text-slate-300 border border-slate-700">
+                        {skill}
+                      </span>
+                    ))}
+                  </div>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section id="goals" className="max-w-6xl mx-auto px-5 py-16">
+          <div className="grid md:grid-cols-2 gap-8 items-start">
+            <div>
+              <p className="text-blue-300 font-medium mb-2">Career Goals</p>
+              <h2 className="text-3xl md:text-4xl font-bold mb-5">My next step is gaining hands-on IT experience.</h2>
+              <p className="text-slate-300 leading-8 text-lg">
+                I am ready to begin in an entry-level role where I can support users, follow IT procedures, learn from senior staff, and continue developing my technical confidence.
+              </p>
+            </div>
+            <div className="space-y-5">
+              <div className="bg-slate-900 border border-slate-800 rounded-3xl p-6">
+                <h3 className="text-xl font-semibold mb-3">🎯 Short-Term Goal</h3>
+                <p className="text-slate-300 leading-7">
+                  Secure an entry-level IT Support Technician, Help Desk, or Technical Support role where I can gain practical workplace experience.
+                </p>
+              </div>
+              <div className="bg-slate-900 border border-slate-800 rounded-3xl p-6">
+                <h3 className="text-xl font-semibold mb-3">🚀 Long-Term Goal</h3>
+                <p className="text-slate-300 leading-7">
+                  Continue growing into more advanced IT support, systems administration, or networking roles after building strong hands-on experience.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="contact" className="bg-blue-500">
+          <div className="max-w-6xl mx-auto px-5 py-16 text-white">
+            <div className="grid md:grid-cols-2 gap-10 items-center">
+              <div>
+                <p className="font-medium mb-2 text-blue-950">Contact</p>
+                <h2 className="text-3xl md:text-4xl font-bold mb-4">Open to entry-level IT support opportunities.</h2>
+                <p className="text-blue-950/80 text-lg leading-8">
+                  Thank you for viewing my portfolio. I am interested in IT Support Technician, Help Desk, and Technical Support roles.
+                </p>
+              </div>
+              <div className="bg-white/15 rounded-3xl p-7 border border-white/20 space-y-4">
+                <p>📧 <a href="mailto:Maharjanshreepunj@gmail.com" className="hover:underline">Maharjanshreepunj@gmail.com</a></p>
+                <p>📞 <a href="tel:0416504086" className="hover:underline">0416 504 086</a></p>
+                <p>📍 Hurstville, NSW</p>
+                <p>🔗 <a href="https://www.linkedin.com/in/maharjan-shreepunj-5b92683ba" className="hover:underline">LinkedIn Profile</a></p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer className="bg-slate-950 border-t border-slate-800 py-6 text-center text-slate-500 text-sm">
+        © 2026 Shreepunj Maharjan. IT Support Portfolio.
+      </footer>
+    </div>
+  );
+}
